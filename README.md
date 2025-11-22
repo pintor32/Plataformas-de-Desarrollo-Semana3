@@ -4,6 +4,6 @@ node server.js
 # Frontend
 npm start
 # Mongo DB
-docker run --name mi-mongo -p 27017:27017 -d mongo
+docker-compose up -d
 # Poblar DB
 http://localhost:5000/api/seed
