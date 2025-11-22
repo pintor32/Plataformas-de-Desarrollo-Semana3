@@ -29,7 +29,6 @@ const Empleado = mongoose.model("Empleado", empleadoSchema);
 
 // CONTROLADOR
 const EmpleadoController = {
-  // Obtener empleados (con o sin filtro)
   getEmpleados: async (req, res) => {
     const { cargo } = req.query;
 
@@ -83,7 +82,7 @@ app.get("/api/seed", async (req, res) => {
     { id:"004", nombre: "Luis Mora", cargo: "Cajero", salario: 1200 },
     { id:"005", nombre: "Carlos Diaz", cargo: "Seguridad", salario: 1300 },
   ];
-  await Empleado.deleteMany({}); // Borra lo anterior para no duplicar
+  await Empleado.deleteMany({});
   await Empleado.insertMany(datosIniciales);
   res.json({ message: "Base de datos poblada con datos de prueba" });
 });

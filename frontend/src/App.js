@@ -42,7 +42,7 @@ function App() {
         backgroundColor: "#f2f2f2",
       }}
     >
-      <h1>Sistema consulta de Empleados</h1>
+      <h1>Sistema Consulta de Empleados</h1>
 
       <div
         style={{
@@ -60,7 +60,7 @@ function App() {
             placeholder="Ej: Cajero, Gerente..."
             value={cargo}
             onChange={(e) => setCargo(e.target.value)}
-            style={{ padding: "5px", marginRight: "10px" }}
+            style={{ padding: "10px", marginRight: "10px" }}
           />
           <button
             type="submit"

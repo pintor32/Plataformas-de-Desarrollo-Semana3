@@ -1,7 +1,7 @@
 version: "3.8"
 
 services:
-  # Servicio 1: La Base de Datos
+  # Servicio 1: Base de Datos
   mongodb:
     image: mongo
     container_name: mi-mongo-taller
@@ -9,11 +9,11 @@ services:
     ports:
       - "27017:27017"
     volumes:
-      - ./mongo_data:/data/db # Persistencia: Guarda los datos en tu Mac
+      - ./mongo_data:/data/db
     environment:
       - MONGO_INITDB_DATABASE=taller_mvc
 
-  # Servicio 2: Interfaz Gráfica Web (Opcional pero recomendada)
+  # Servicio 2: Interfaz Gráfica Web
   mongo-express:
     image: mongo-express
     container_name: mi-panel-admin
